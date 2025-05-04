@@ -1,2 +1,2 @@
 ## Index
-- [Observer/Pubsub/EventListener]
+- [[Observer/Pubsub/EventListener]]
