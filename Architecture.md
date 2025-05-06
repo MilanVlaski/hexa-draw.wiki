@@ -7,7 +7,7 @@ A domain model [[definition|Glossary]]
     - The model in code, one which strives to be the same as the model in the user's head (also called domain model)
     - The application model
 
-The application model has certain rules for how the app operates, and handles user input, transforming it into changes in the domain model. A click outside the border of the app, means nothing in the domain, but a click somewhere on the diagram must be translated into some kind of domain event.
+The application model has certain rules for how the app operates, and handles user input, transforming it into changes in the domain model. A click outside the border of the app, means nothing in the domain, but a click somewhere on the diagram must be translated into some kind of domain event. See [[Observer-Pubsub-EventListener]]
 ### Proposal 1
 - App - helps the user interact with the domain?
 - View - displaying the domain model
