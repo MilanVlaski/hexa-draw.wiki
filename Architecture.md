@@ -19,3 +19,17 @@ The application model has certain rules for how the app operates, and handles us
 
 A fun question. What is a Canvas? A view? Part of the app model? Part of the drawing model? A monster?
 MV: There's a Canvas, and it has it's components in both the View, and in different models (depends on how many models we come up with)
+## Canvas Model
+
+<table>
+<tr>
+<td>
+  <img src="https://github.com/user-attachments/assets/43592160-a4f4-4fde-ae7f-241f9e4118bc" width="800">
+</td>
+<td>
+  The Circuit and its listener are part of the domain layer. The Canvas is part of the application layer, along with its listener. CanvasView and its logic belong to the View layer.
+
+The addition of the Canvas is because there is a lot of logic to do when drawing, and coordinates, that do not belong to the domain layer, which should only know about the logical relationships between components, and the data inside.
+</td>
+</tr>
+</table>
