@@ -1,8 +1,5 @@
 ## MVC
-_It has a GUI, so it must be MVC. We will make a big Model, a big View and a big Controller. Hooray!_
-
-I (MV) think that that the Spring and Thymeleaf idea of a Model is pretty terrible and useless, namely, a DTO that is then put into HTML.
-As these approaches are unsatisfactory, we intend to document our findings about the Architecture in this page.
+MVC is not about having an MVC package structure. It's about splitting your Models and Views up, in a fine grained way. The idea behind is that the user has a mental __model__, which they need to see on screen, a __View__ of the __Model__.
 ## Explaining The Model
 A domain model [[definition|Glossary]]
   - Things get complicated when words from the application domain become used in the problem domain. For example, a user is drawing a PCB board, and they refer to that as a diagram. We can say that there are many models at play here:
